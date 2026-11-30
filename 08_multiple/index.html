@@ -529,6 +529,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        前回の答案から
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#0" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -541,7 +552,7 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#_2" class="md-nav__link">
+  <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       
         何をする道具か
@@ -574,7 +585,7 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#_3" class="md-nav__link">
+  <a href="#_4" class="md-nav__link">
     <span class="md-ellipsis">
       
         前回とのつながり ―― 検定と区間推定は、同じことの裏表
@@ -602,7 +613,7 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#_4" class="md-nav__link">
+  <a href="#_5" class="md-nav__link">
     <span class="md-ellipsis">
       
         なぜ「差がない」のほうを立てるのか
@@ -696,7 +707,7 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_5" class="md-nav__link">
+  <a href="#_6" class="md-nav__link">
     <span class="md-ellipsis">
       
         今日のまとめ
@@ -953,6 +964,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        前回の答案から
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#0" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -965,7 +987,7 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#_2" class="md-nav__link">
+  <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       
         何をする道具か
@@ -998,7 +1020,7 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#_3" class="md-nav__link">
+  <a href="#_4" class="md-nav__link">
     <span class="md-ellipsis">
       
         前回とのつながり ―― 検定と区間推定は、同じことの裏表
@@ -1026,7 +1048,7 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#_4" class="md-nav__link">
+  <a href="#_5" class="md-nav__link">
     <span class="md-ellipsis">
       
         なぜ「差がない」のほうを立てるのか
@@ -1120,7 +1142,7 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_5" class="md-nav__link">
+  <a href="#_6" class="md-nav__link">
     <span class="md-ellipsis">
       
         今日のまとめ
@@ -1221,10 +1243,49 @@
 </ul>
 <p>到達目標との対応：<strong>G2（p値の限界・統計的誤用の批判的検証）</strong> の中核。</p>
 <hr />
+<h2 id="_2">前回の答案から<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>第7回（区間推定と独立の前提）の記述（パートB・60点）は、締切（12/1 13:00）の前日までに
+<strong>18名</strong>が提出し、全員の採点が終わっている。<strong>平均 57.0点／全員が52点以上。</strong></p>
+<div class="admonition success">
+<p class="admonition-title">「確率は0か1」まで届いた答案</p>
+<blockquote>
+<p>「手元にある区間の端点は固定されており、真値を含むか否かは決まっているため<strong>確率は0か1である</strong>。」</p>
+</blockquote>
+<p>真値が固定なだけでなく、<strong>作ってしまった区間ももう動かない</strong>。
+0か1しかないものに「95%」はつけられない ―― だからカバレッジ（手続きの当たり率）という
+別の言葉が必要になる。この順序まで書けた答案が4名あった。</p>
+<p>100本中の的中本数は、人によって <strong>89本・94本・96本</strong> と違った。理論は約95本である。
+<strong>1回の実験ではぴったりにならない。</strong>だから 20,000 回まで増やして確かめた。</p>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">当たり率を、分数の形に置いた答案</p>
+<blockquote>
+<p>「手続きの当たり率は、<strong>区間の半幅 ÷ 標本平均の本当のばらつき</strong> で決まる。」</p>
+</blockquote>
+<p>そのうえで、相関があるとき</p>
+<ul>
+<li><strong>分母</strong>（本当のばらつき）は <strong>約3倍に膨らむ</strong></li>
+<li><strong>分子</strong>（半幅 = <span class="arithmatex">\( t \cdot s/\sqrt{n} \)</span>）は <strong><span class="arithmatex">\( s \)</span> が縮むので狭くなる</strong></li>
+</ul>
+<p><strong>両方が逆向きに動く。</strong>だからカバレッジが 95% から 42% へ急落する。
+言葉で「過小評価される」と書くより、この分数のほうが速い。</p>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">今日に直接つながる一文</p>
+<blockquote>
+<p>「標準誤差を過小評価すると、<strong>検定統計量の絶対値が大きくなり、p値も不当に小さくなる</strong>。」</p>
+</blockquote>
+<p>前回は「区間が狭すぎて当たらなくなる」側を見た。
+<strong>同じ原因が、検定の側では「出るはずのない有意差が出る」という形で現れる。</strong>
+今日は、それを<strong>別の原因</strong>（検定を何回も繰り返すこと）でも起こせる、という話をする。</p>
+<p>減点の理由は4名が「自分の数値を引いていない」だった。<strong>概念の誤りはなかった。</strong>
+なお「約95本」は理論値なので引用に数えていない。<strong>95からずれた自分の数字にこそ意味がある。</strong></p>
+</div>
+<hr />
 <h2 id="0">0. そもそも検定とは何か ―― いつ使うのか<a class="headerlink" href="#0" title="Permanent link">&para;</a></h2>
 <p>この回は「検定を<strong>繰り返す</strong>と何が起きるか」が主題である。その前に、検定そのものを一度押さえておく。
 （帰無仮説・有意水準などの用語は、次の節の「先に定義」で与える。）</p>
-<h3 id="_2">何をする道具か<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h3>
+<h3 id="_3">何をする道具か<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h3>
 <blockquote>
 <p><strong>検定とは、目の前の差が「偶然のゆらぎだけで説明がつくかどうか」を判定する手続きである。</strong></p>
 </blockquote>
@@ -1273,7 +1334,7 @@
 <p>この取り違えは、この回の主題と直接つながっている。
 <strong>20色のうち緑だけが p&lt;0.05 になったとき</strong>、「緑が原因である確率は95%」ではまったくない。
 効果がゼロでも、20回やれば1回くらいは起きることだからである。</p>
-<h3 id="_3">前回とのつながり ―― 検定と区間推定は、同じことの裏表<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h3>
+<h3 id="_4">前回とのつながり ―― 検定と区間推定は、同じことの裏表<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h3>
 <div class="admonition success">
 <p class="admonition-title">先に区間を見れば、検定の答えは読める</p>
 <p>2つのグループの差について <strong>95%信頼区間</strong> を作ったとする。</p>
@@ -1329,7 +1390,7 @@
 <li><strong>有意である</strong>：検定統計量が、帰無仮説のもとではめったに出ない領域（<strong>棄却域</strong>）に入った、ということ。</li>
 </ul>
 </div>
-<h3 id="_4">なぜ「差がない」のほうを立てるのか<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h3>
+<h3 id="_5">なぜ「差がない」のほうを立てるのか<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h3>
 <p>主張したいのは「差がある」なのに、立てるのは「差がない」。わざわざ回りくどい。理由は2つある。</p>
 <p><strong>理由1：仮説は、偽であることは示せても、真であることは示しにくい。</strong></p>
 <p>「朝顔が咲くのは、周りが明るくなるからだ」が<strong>正しい</strong>と示すには、気温のせいではない・暗い時間の長さのせいではない……と、あらゆる対抗仮説を潰さなければならない。しかも<strong>潰し切れたかどうかが分からない。</strong>
@@ -1595,7 +1656,7 @@
 <p>「有意差が出ました（p&lt;0.05）」と聞いたら、まず問う ―― <strong>『それ、何回検定したうちの1つ？』『仮説は先に決めてあった？』</strong>。多くの“発見”は、たくさん試した中のまぐれ当たりだ。これを疑えることが、第9回（効果量とp値批判）へとつながる。</p>
 </div>
 <hr />
-<h2 id="_5">今日のまとめ<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h2>
+<h2 id="_6">今日のまとめ<a class="headerlink" href="#_6" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
 <tr>
