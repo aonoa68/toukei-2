@@ -63,6 +63,7 @@ extra_javascript:
 # 式変形ステッパー
 extra_css:
   - stylesheets/derivation.css
+  - stylesheets/colorkey.css
 
 nav:
   - ホーム: index.md
