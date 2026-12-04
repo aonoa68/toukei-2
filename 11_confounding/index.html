@@ -943,7 +943,8 @@
 
 
 <h1 id="11">第11回　交絡と疑似相関<a class="headerlink" href="#11" title="Permanent link">&para;</a></h1>
-<p><strong>12/19（土）Ⅳ講・補講</strong>（11/17 休講ぶん。実施の方法は決まりしだいMoodleでお知らせします）</p>
+<p><strong>12/19（土）・補講</strong>（11/17 休講ぶん）／🔴 <strong>オンデマンドで実施します。教室には集まりません。</strong>
+解説動画・ノートブック・スライドを 12/19 に Moodle へ掲載します。各自の都合のよい時間に進めてください。</p>
 <blockquote>
 <p>見せかけの相関を、統制（調整）で見破る</p>
 </blockquote>
@@ -976,6 +977,24 @@
 <hr />
 <h2 id="1">1. アイスと水難事故 ―― 共通原因という交絡<a class="headerlink" href="#1" title="Permanent link">&para;</a></h2>
 <p>「アイスの売上」と「水難事故の件数」は <strong>強く相関する</strong>（Colabで r≈0.78）。アイスを禁止すれば事故は減る？</p>
+<div class="admonition info">
+<p class="admonition-title">先に定義 ―― 交絡・疑似相関・統制</p>
+<p>この回の題名になっている語を、使う前に置いておく。<strong>3つは別のものを指している。</strong></p>
+<ul>
+<li><strong>交絡（confounding）</strong> … 調べたい2つの変数の<strong>両方に影響する第三の変数</strong>があるために、
+  その第三の変数の効果と、調べたい関係とが<strong>分離できなくなっている状態</strong>。
+  その第三の変数を<strong>交絡変数</strong>と呼ぶ。</li>
+<li><strong>疑似相関（見せかけの相関）</strong> … 交絡の<strong>結果として観測される相関</strong>。
+  相関はたしかに出ているが、2つのあいだに直接の因果はない。</li>
+<li><strong>統制（control／調整）</strong> … 交絡変数の影響を<strong>そろえる</strong>か<strong>差し引く</strong>かして、
+  その影響を取り除いたうえで関係を見る操作。</li>
+</ul>
+<p><strong>「交絡」は原因側のしくみ、「疑似相関」は見えている現象、「統制」はこちらが打つ手</strong>である。
+下の例でいえば、交絡変数が気温、疑似相関がアイスと事故の r ≈ 0.78、
+統制が「気温をそろえて見る」にあたる。</p>
+<p>🔴 <strong>交絡は「相関が嘘」という意味ではない。</strong>相関そのものは本物で、
+嘘になるのは<strong>そこから読み取った因果</strong>のほうである。</p>
+</div>
 <p>もちろん違う。両方を引き起こす <strong>共通の原因＝気温</strong> があるからだ。暑い日はアイスも売れるし、水遊びも増えて事故も増える。アイスと事故に直接の因果はない ―― これが <strong>疑似相関（見せかけの相関）</strong>。</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>アイス  ←  気温  →  水難事故
 <a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>        （共通原因＝交絡）
@@ -1080,7 +1099,50 @@
 <hr />
 <h2 id="4">4. 統制すれば何でも解決？ ―― やりすぎの罠（コライダー）<a class="headerlink" href="#4" title="Permanent link">&para;</a></h2>
 <p>「手元の変数を全部統制すればいい」も誤りだ。</p>
-<p>交絡（共通の原因）は統制すべきだが、<strong>合流点（コライダー：2つの原因が共通して引き起こす結果）を統制すると、逆に存在しない相関を作り出す</strong>。何を統制し、何を統制してはいけないかは、変数どうしの因果の向きを考えないと決められない。</p>
+<div class="admonition info">
+<p class="admonition-title">先に定義 ―― コライダー（合流点）</p>
+<ul>
+<li><strong>コライダー（collider／合流点）</strong> … <strong>2つの変数が共通して引き起こす「結果」</strong>。
+  矢印が1つの変数に向かって<strong>流れ込んでいる</strong>（collide ＝ 衝突する）ので、この名がついている。</li>
+</ul>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>交絡（共通の原因）        コライダー（共通の結果）
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>     z                        c
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>    ↙ ↘                      ↗ ↖
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>  x     y                  x     y
+</code></pre></div>
+<p><strong>矢印の向きだけが違う。</strong>それだけで、統制したときに起きることが正反対になる。</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>構造</th>
+<th>統制すると</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>交絡</strong></td>
+<td><span class="arithmatex">\(x \leftarrow z \rightarrow y\)</span>（共通の原因）</td>
+<td>🔵 見せかけの相関が<strong>消える</strong> ―― 統制すべき</td>
+</tr>
+<tr>
+<td><strong>コライダー</strong></td>
+<td><span class="arithmatex">\(x \rightarrow c \leftarrow y\)</span>（共通の結果）</td>
+<td>🔴 無かった相関が<strong>生まれる</strong> ―― 統制してはいけない</td>
+</tr>
+</tbody>
+</table>
+<p>🔴 <strong>そして、どちらなのかはデータを見ても分からない。</strong>偏相関 <span class="arithmatex">\(r_{xy \cdot z}\)</span> の計算式は、
+<span class="arithmatex">\(z\)</span> が原因でも結果でも<strong>同じ形のまま実行できてしまう</strong>（導出③）。</p>
+</div>
+<p>交絡（共通の原因）は統制すべきだが、<strong>コライダーを統制すると、逆に存在しない相関を作り出す。</strong></p>
+<p>身近な例でいえば、「才能」と「容姿」は本来無関係でも、<strong>芸能界でデビューした人だけ</strong>を見ると
+負の相関が出る。どちらかが十分高ければデビューできるので、<strong>才能がさほどでもないのにデビューできた人は、
+容姿のほうが高いはず</strong>だからだ。デビューという「共通の結果」で絞り込んだこと自体が、
+無かった関係を作り出している（<strong>下の導出③</strong>で数値を出している。母集団全体では <span class="arithmatex">\(r = -0.002\)</span> なのに、
+デビュー組だけに絞ると <span class="arithmatex">\(r = -0.686\)</span> になる）。</p>
+<p><strong>「とりあえず使える変数を全部入れて統制する」は、だからやってはいけない。</strong>
+何を統制し、何を統制してはいけないかは、<strong>変数どうしの因果の向きを考えないと決められない。</strong></p>
 <div class="admonition note">
 <p class="admonition-title">だから因果ダイアグラム（DAG）</p>
 <p>「A→B」の矢印で変数間の因果の向きを描いた図を <strong>DAG</strong> という。これを描くと、どれが交絡（統制すべき）で、どれがコライダー（統制してはいけない）かが見分けられる。統制は機械作業ではなく、因果の仮説に基づく判断だ。</p>
@@ -1089,8 +1151,8 @@
 <details class="note" open="open">
 <summary>導出③：コライダーを統制すると、ない相関が生まれる</summary>
 <p>導出①は「共通の<strong>原因</strong>」を統制する話だった。ここでは「共通の<strong>結果</strong>」を統制するとどうなるかを見る。2つの原因 <span class="arithmatex">\(x\)</span>、<span class="arithmatex">\(y\)</span> が共通の結果 <span class="arithmatex">\(c\)</span> を引き起こす構造である。</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>x  →  c  ←  y
-<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>    （合流点＝コライダー）
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>x  →  c  ←  y
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>    （合流点＝コライダー）
 </code></pre></div>
 <p>例を作ってみる。才能 <span class="arithmatex">\(x\)</span> と容姿 <span class="arithmatex">\(y\)</span> は<strong>互いに独立</strong>とし、どちらかが十分高ければ芸能界にデビューできる（<span class="arithmatex">\(x + y &gt; 1.5\)</span> なら <span class="arithmatex">\(c = 1\)</span>）とする。母集団では <span class="arithmatex">\(x\)</span> と <span class="arithmatex">\(y\)</span> に何の関係もない。</p>
 <p>ところが<strong>デビューした人だけ</strong>を見ると、<span class="arithmatex">\(x + y\)</span> が大きいという条件がついている。すると、才能がさほどでもないのにデビューできた人は、容姿のほうが高いはずだ。逆もまた同じ。<strong>条件をつけたこと自体が、2つの間に負の関係を作り出す。</strong></p>
