@@ -1041,7 +1041,7 @@
 <li><strong>第2種の過誤</strong>と<strong>検出力</strong>を理解し、「有意差なし」を「差がない」と読まない</li>
 <li>見つけたい効果の大きさから、<strong>必要な人数</strong>を見積もれる</li>
 <li>p値だけで結論せず、効果量（＋信頼区間）をセットで報告する作法を身につける</li>
-<li><strong>発展</strong>：<span class="arithmatex">\(t=d\sqrt{n/2}\)</span> を導き、p 値が <span class="arithmatex">\(n\)</span> で動く一方 <span class="arithmatex">\(d\)</span> が動かない理由を式で説明できる</li>
+<li><strong>発展</strong>：<span class="arithmatex">\(t=d\sqrt{n/2}\)</span> を導き、p 値が <span class="arithmatex">\(n\)</span> で動く一方、<strong>母効果量 <span class="arithmatex">\(\delta\)</span></strong> は動かない理由を式で説明できる</li>
 </ul>
 <p>到達目標との対応：<strong>G2（p値の限界と効果量の重要性を理解し、統計的誤用を批判的に検証できる）</strong> の本丸。</p>
 <hr />
@@ -1078,6 +1078,26 @@
 <p>ここで「有意」というのは、前回までと同じ意味である。<strong>有意水準 <span class="arithmatex">\(\alpha\)</span></strong>（ふつう 0.05）を標本を見る前に決めておき、<strong><span class="arithmatex">\(p \le \alpha\)</span> なら帰無仮説を棄却する</strong>、という約束だった。上の表で <span class="arithmatex">\(n=10{,}000\)</span> のとき <span class="arithmatex">\(p=0.0003\)</span> は 0.05 を下回るので「有意」になる。</p>
 <p>問題は、<strong>この約束がどこにも「差が大きい」とは言っていない</strong>ことである。<span class="arithmatex">\(\alpha\)</span> が制御しているのは第1種の誤りの確率だけで、差の大きさには一言も触れていない。</p>
 <p>理由：t検定の統計量は（差の大きさ）×<span class="arithmatex">\(\sqrt{n}\)</span> におよそ比例する。差が小さくても <span class="arithmatex">\(n\)</span> を増やせば統計量は大きくなり、p値は下がる。<strong>p値は「差の重要さ」ではなく、半分は「標本の大きさ」を映しているだけ</strong>だ。</p>
+<div class="admonition info">
+<p class="admonition-title">先に定義 ―― 効果量 <span class="arithmatex">\(d\)</span>（2026年12月8日に書き足しました）</p>
+<p>次の導出①で <span class="arithmatex">\(d\)</span> という記号を使う。<strong>この回の主役なので、先に置いておく。</strong></p>
+<p><strong>効果量</strong>（effect size）とは、<strong>差を「ばらつき何個ぶん」で測った量</strong>である。
+2群の平均を比べるときは <strong>Cohen's <span class="arithmatex">\(d\)</span></strong> を使う。</p>
+<div class="arithmatex">\[ d=\frac{\bar{x}_A-\bar{x}_B}{s_p} \qquad(\text{差が、標準偏差 } s_p \text{ いくつぶんか}) \]</div>
+<p>分母の <span class="arithmatex">\(s_p\)</span> は2群をまとめた標準偏差（<strong>プールした標準偏差</strong>。すぐ下で定義する）。</p>
+<p><strong>なぜ、ばらつきで割るのか。</strong></p>
+<ul>
+<li><strong>単位が消える。</strong>「0.5点」「0.2kg」のままでは、科目も尺度も違う研究どうしを比べられない。
+  ばらつきで割ると、どれも「標準偏差いくつぶん」という共通の物差しになる</li>
+<li><strong>「大きい差」の意味が決まる。</strong>点数が10点ばらつく集団での0.5点差と、
+  1点しかばらつかない集団での0.5点差は、同じ0.5点でもまったく重みが違う</li>
+</ul>
+<p>目安は <span class="arithmatex">\(d=0.2\)</span> 小、<span class="arithmatex">\(0.5\)</span> 中、<span class="arithmatex">\(0.8\)</span> 大。
+🔴 <strong>ただしこれは説明のための便宜的な目安で、実用上の価値を決める境界ではない</strong>（§2で詳しく）。</p>
+<p>🔴 <strong>もうひとつ、先に言っておく。</strong>母集団の効果量 <span class="arithmatex">\(\delta\)</span> と、標本から計算した推定値 <span class="arithmatex">\(d\)</span> は<strong>別のもの</strong>である。
+<span class="arithmatex">\(n\)</span> で動かないのは <span class="arithmatex">\(\delta\)</span> のほうで、<span class="arithmatex">\(d\)</span> は標本ごとに動く。これも §2 で扱う。</p>
+<p>ここでは「<strong>差を、ばらつきで割った量</strong>」とだけ覚えて先へ進んでよい。</p>
+</div>
 <h3 id="1t-dsqrtn2-p-n">導出①：<span class="arithmatex">\(t = d\sqrt{n/2}\)</span> ―― p 値が <span class="arithmatex">\(n\)</span> で動く正体<a class="headerlink" href="#1t-dsqrtn2-p-n" title="Permanent link">&para;</a></h3>
 <p>2つの式を並べて割るだけで、関係がそのまま出る。<strong>新しい概念は使わない。</strong></p>
 <div class="admonition tip">
@@ -1472,6 +1492,66 @@
 </div>
 <p><strong>使った数学</strong>：標準誤差の考え方と区間推定（統計学Ⅰ 第6回・第7回）。</p>
 </details>
+<div class="admonition abstract">
+<p class="admonition-title">ASAの声明 ―― 学会が「p値の使い方」を名指しで注意した（2026年12月8日に書き足しました）</p>
+<p>ここまでの話は、この授業だけの意見ではない。
+<strong>アメリカ統計学会（American Statistical Association, ASA）が2016年に声明を出している。</strong>
+統計学の学会が「ある手法の使い方」についてこうした声明を出すのは異例のことで、
+それだけ<strong>p値の誤用が広がっていた</strong>ということである。</p>
+<p>声明は6つの原則からなる。原文は英語だが、中身を日本語でまとめるとこうなる。</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>原則（要約）</th>
+<th>この授業のどこ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>p値は、<strong>データが、想定したモデルとどれくらい合わないか</strong>を示せる</td>
+<td>第8回・今回</td>
+</tr>
+<tr>
+<td>2</td>
+<td>🔴 p値は、<strong>仮説が正しい確率でも、データが偶然だけで生じた確率でもない</strong></td>
+<td>今回 §3・B1</td>
+</tr>
+<tr>
+<td>3</td>
+<td>🔴 結論や意思決定を、<strong>p値がある基準を超えたかどうかだけ</strong>で決めてはいけない</td>
+<td>第8回（多重性・p-hacking）</td>
+</tr>
+<tr>
+<td>4</td>
+<td>正しい推論には、<strong>すべてを報告する透明性</strong>が要る（何回検定したかを含む）</td>
+<td>第8回（事前登録・HARKing）</td>
+</tr>
+<tr>
+<td>5</td>
+<td>🔴 <strong>p値も「有意」も、効果の大きさや結果の重要さを測らない</strong></td>
+<td><strong>今回の中心</strong></td>
+</tr>
+<tr>
+<td>6</td>
+<td>p値だけでは、仮説やモデルについての<strong>証拠の強さを十分に測れない</strong></td>
+<td>今回 §2・§3</td>
+</tr>
+</tbody>
+</table>
+<p><strong>原則5が、この回のテーマそのものである。</strong>そして原則2は、第8回のB2で書いてもらった
+「p値は帰無仮説が正しい確率ではない」と同じことを言っている。</p>
+<ul>
+<li>声明（PDF・英語）：<a href="https://www.amstat.org/asa/files/pdfs/P-ValueStatement.pdf">The ASA Statement on p-Values: Context, Process, and Purpose</a>
+  （Wasserstein &amp; Lazar, <em>The American Statistician</em> 70(2), 2016）</li>
+<li>ASAは2019年にも特集号の巻頭言 "Moving to a World Beyond p&lt;0.05" を出しており、
+  議論はいまも続いている</li>
+</ul>
+<p>🔴 <strong>「p値を使うな」という声明ではない。</strong>言っているのは
+<strong>「p値だけで結論するな、何を測っている数なのかを分かって使え」</strong>である。
+だから今回は、p値を捨てるのではなく<strong>効果量と信頼区間をセットで見る</strong>という形にしている。</p>
+</div>
 <div class="admonition quote">
 <p class="admonition-title">p値との正しい付き合い方</p>
 <p>p値は「<strong>帰無仮説と検定の仮定が正しいとしたとき、観測した差と同じかそれ以上に極端な差が出る確率</strong>」であって、<strong>差の大きさでも、仮説が正しい確率でも、結果の重要さでもない</strong>。「有意差が出た」と聞いたら問う ―― <strong>『効果量は？ それは実生活で意味のある大きさ？』</strong>。p値と効果量、両方をそろえて初めて結論できる。</p>
