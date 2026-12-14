@@ -585,6 +585,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        前回の答案から
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#1" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -640,7 +651,7 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_2" class="md-nav__link">
+  <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       
         今日のまとめ
@@ -843,6 +854,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        前回の答案から
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#1" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -898,7 +920,7 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#_2" class="md-nav__link">
+  <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       
         今日のまとめ
@@ -995,6 +1017,113 @@
 <li><strong>発展</strong>：平均因果効果 <span class="arithmatex">\(E[Y(1)]-E[Y(0)]\)</span> を定義し、ランダム化がそれを <span class="arithmatex">\(E[Y\mid T=1]-E[Y\mid T=0]\)</span> と一致させることを、自分で導ける</li>
 </ul>
 <p>到達目標との対応：<strong>G3（因果推論の基礎を理解し、観察データからの安易な因果主張を見抜ける）</strong> の出発点。</p>
+<hr />
+<h2 id="_2">前回の答案から<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<div class="admonition note">
+<p class="admonition-title">この節は、授業で話すことと<strong>同じもの</strong>です</p>
+<p>12月15日の授業の冒頭では、<strong>このページのこの節を画面に出して、そのまま読みます。</strong>
+口だけで足す情報はありません。板書もしません。</p>
+<p>つまり、<strong>この節を読んだ人は、授業に出た人とまったく同じものを受け取っています。</strong>
+出られなかった回も、ここで追いつけます。</p>
+<p>第10回以降も同じで、<strong>前の回の講評は毎回ここ</strong>（次の回のページの「前回の答案から」）に載せます。
+「授業で言ったきり、どこにも残っていない話」は作りません。</p>
+</div>
+<p>第9回（効果量とp値批判）の記述（パートB・60点）は、<strong>17名</strong>が提出した。<strong>採点は12月14日に終わっている。</strong>
+<strong>17名中10名が満点</strong>、平均 56.1点。</p>
+<div class="admonition success">
+<p class="admonition-title">この回の核心を、そのまま言い当てた一文があった</p>
+<blockquote>
+<p>「<strong>p値は『差の重要さ』ではなく『標本の大きさ』を表している</strong>」</p>
+</blockquote>
+<p>この一文が、第9回で持ち帰ってほしかったことのすべてである。</p>
+<p>多くの答案が、役割分担を正しく書けていた。</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>標本サイズ n との関係</th>
+<th>何を表すか</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>p値</strong></td>
+<td>n を大きくすれば、どんな小さな差でも有意になる</td>
+<td>「この差が偶然で出る確率」であって、差の大きさではない</td>
+</tr>
+<tr>
+<td><strong>効果量 d</strong></td>
+<td>計算式に n が入らない</td>
+<td>ばらつきを単位にした<strong>差の大きさそのもの</strong></td>
+</tr>
+</tbody>
+</table>
+<p>とくに良かったのは、この書き方である。</p>
+<blockquote>
+<p>「効果量dは<strong>変わらないまま</strong>、p値だけが小さくなる」</p>
+</blockquote>
+<p>片方が動き、もう片方が動かない。<strong>その対比</strong>が書けている人は、仕組みを掴んでいる。
+ノートで各群100人と各群10万人を見比べたとき、<strong>dの値がほとんど動かなかったこと</strong>を確かめてほしい。</p>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">もう一方の誤解のほうが危ない ―― 非有意は「差がない」ではない</p>
+<p>B2では「有意だが重要でない」側を選ぶ人が多かったが、
+<strong>「重要そうだが（標本が小さく）有意と言えない」</strong>側を選んだ答案もあった。
+実はこちらのほうが危ない誤解である。</p>
+<ul>
+<li>友人6人で試した勉強法で平均点が大きく上がったのに、有意にならなかった</li>
+<li>→ 「効果がない」のではなく、<strong>人数が少なくて見つけられなかった</strong>（<strong>検出力</strong>の不足）</li>
+</ul>
+<p>さらに一歩進んだ指摘もあった。</p>
+<blockquote>
+<p>「少人数では、<strong>効果量の推定値も不安定</strong>になる」</p>
+</blockquote>
+<p>そのとおりである。小標本では、d そのものが当てにならない。
+「d が大きいから効果がある」とも言い切れない、ということまで含めて読む必要がある。</p>
+</div>
+<div class="admonition info">
+<p class="admonition-title">引用について ―― 5名が観点③（根拠・6点）を引いた</p>
+<p>この回のB1は「<strong>Colabが出した数値を1つ以上引用すること</strong>」が条件だった。<strong>5名が引用なしだった。</strong></p>
+<p>惜しかったのは2つ。</p>
+<ol>
+<li><strong>課題文に書いてある「0.5ポイント」を引いた人。</strong>
+   それは問題文に印刷してある値であって、<strong>ノートの出力ではない。</strong>
+   自分の画面に出た d や p値、検出力、必要人数のどれかを引くこと。</li>
+<li>🔴 <strong>「効果量 d＝、p値＝と算出された」と、値が空欄のまま出した人。</strong>
+   引用するつもりで書き始めて、数字を入れ忘れている。
+   <strong>提出する前に、穴が埋まっているかを一度だけ見返すこと。</strong></li>
+</ol>
+</div>
+<div class="admonition info">
+<p class="admonition-title">B2は「設問の形」に合わせる</p>
+<p>B2は「<strong>あなたの身近な例を1つ考え</strong>、①p値だけを見るとどんな間違った判断をしてしまうか、
+②効果量も見ると判断はどう変わるか」の2点を書く問題だった。</p>
+<p><strong>効果量の説明だけで終わっていた答案</strong>が1つあった。内容は正確だったが、
+聞かれているのは<strong>具体的な場面に即して、判断がどう変わるか</strong>である。
+一般論で終わらず、<strong>自分が挙げた例に戻って</strong>書くこと。</p>
+</div>
+<div class="admonition danger">
+<p class="admonition-title">こちらの不備を1つ ―― 課題文に値を書いてしまっていた</p>
+<p>「引用には<strong>自分の画面に出た値</strong>を使うこと。ここには値を書かない」と言っておきながら、
+<strong>こちらが課題文に具体的な値を書いていた箇所</strong>があった。</p>
+<ul>
+<li><strong>第9回</strong>：引ける量の例として、<strong>検出力の具体的な値</strong>を書いていた</li>
+<li><strong>第10回</strong>：「RCTで得られた差」のあとに、<strong>答えにあたる値</strong>を書いていた</li>
+</ul>
+<p>どちらも <strong>2026年12月13日に削除した。</strong>
+<strong>すでにその値を引用して提出した人を、減点することはない。</strong>
+直したあとの課題文は、このページと第9回のページで確認できる。</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">出し直しについて</p>
+<p>出し直しの締切は <strong>2027年1月26日(火) 23:59</strong>（第1回から第14回まで共通）。</p>
+<ul>
+<li>いまの点は残る。<strong>直して点が下がることは絶対にない。</strong></li>
+<li>期限内に出したものを直した場合は、<strong>増えたぶんの半分</strong>が乗る。</li>
+</ul>
+<p><strong>B2が白紙のまま提出された答案が1件あった。</strong>講評欄にも書いたので、出し直してほしい。
+くわしくは<a href="../">ホーム</a>を見ること。</p>
+</div>
 <hr />
 <h2 id="1">1. 直感クイズ ―― サプリは効いたのか？<a class="headerlink" href="#1" title="Permanent link">&para;</a></h2>
 <p>あるサプリの利用者を調べたら、<strong>飲んでいる人のほうが健康だった</strong>。これは「サプリが健康にする」という因果の証拠か？</p>
@@ -1120,7 +1249,7 @@
 <p>「Xをした人はYだった」と聞いたら問う ―― <strong>「Xをした人としなかった人は、他の点でそろっている？」「くじで決めた？ それとも本人が選んだ？」</strong>。本人が選んだなら、その差は交絡かもしれない。</p>
 </div>
 <hr />
-<h2 id="_2">今日のまとめ<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<h2 id="_3">今日のまとめ<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
 <tr>
