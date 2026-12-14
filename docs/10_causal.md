@@ -13,6 +13,7 @@
     - [📓 Colabノートを開く（10_causal.ipynb）](https://colab.research.google.com/github/aonoa68/toukei-2/blob/main/colab/10_causal.ipynb)
     - [📝 課題を提出する（Moodle・第10回）](https://moodle.hokusei.ac.jp/mod/assign/view.php?id=990645)
     - 課題の本文は**このページの末尾**にあります
+    - [🤖 NotebookLMで復習する](https://notebook.google.com/notebook/e27a15ca-8b60-4d41-aab6-acf1daad2327)（この回の内容をAIに質問できます。約8分の解説動画もあります）
 <!-- LINKS:END -->
 
 !!! tip "考え方をガイドで確かめる"
