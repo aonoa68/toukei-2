@@ -14,6 +14,7 @@
     - [📓 Colabノートを開く（11_confounding.ipynb）](https://colab.research.google.com/github/aonoa68/toukei-2/blob/main/colab/11_confounding.ipynb)
     - [📝 課題を提出する（Moodle・第11回）](https://moodle.hokusei.ac.jp/mod/assign/view.php?id=990646)
     - 課題の本文は**このページの末尾**にあります
+    - [🤖 NotebookLMで復習する](https://notebook.google.com/notebook/512d6e84-d701-42db-a64a-e1932d6924b5)（この回の内容をAIに質問できます。8分27秒の解説動画もあります）
 <!-- LINKS:END -->
 
 !!! tip "考え方をガイドで確かめる"
