@@ -1648,6 +1648,18 @@ p = 0.47 もそれと一致している。<strong>同じ条件を2通りに言�
 <p>🔴 <strong>下は仮定であって、確かめられない。</strong>
 測っていない交絡が残っていれば崩れる。RCTが強いのは、上を<strong>仮定ではなく事実として作れる</strong>からだった。
 次回（第11回）は、その仮定を置いたうえで何ができるかをやる。</p>
+<div class="admonition example">
+<p class="admonition-title">ノートの §4.5 で、実際に両方を計算している</p>
+<p>「では観察研究でも、交絡を回帰に入れてしまえばいいのでは？」という問いは当然わいてくる。
+<strong>Colabノートの §4.5 でそれをやっている。</strong>交絡（健康志向）を説明変数に入れた重回帰である。</p>
+<div class="arithmatex">\[\text{健康} = \beta_0 + \beta_1 \cdot \text{サプリ} + \beta_2 \cdot \text{健康志向} + \varepsilon\]</div>
+<p>結果は <strong>ノートを自分で動かして確かめること</strong>（課題B1で引用する数値はそこから取る）。
+先に言ってしまうと、<strong>観察研究でも調整すれば真の値（0）にかなり近づく。</strong></p>
+<p>🔴 <strong>それでもRCTが要る理由も、同じセルに書いてある。</strong>
+このシミュレーションは<strong>交絡が「健康志向」1つだけだと私たちが知っていて、
+しかもそれを完全に測れている</strong>から、うまくいっただけである。
+現実には、<strong>測り漏らした交絡があるかどうかを確かめる方法がない。</strong></p>
+</div>
 <hr />
 <h2 id="_3">今日のまとめ<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
 <table>
