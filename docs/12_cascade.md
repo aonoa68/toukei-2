@@ -13,7 +13,7 @@
     - [📓 Colabノートを開く（12_cascade.ipynb）](https://colab.research.google.com/github/aonoa68/toukei-2/blob/main/colab/12_cascade.ipynb)
     - [📝 課題を提出する（Moodle・第12回）](https://moodle.hokusei.ac.jp/mod/assign/view.php?id=990647)
     - 課題の本文は**このページの末尾**にあります
-    - [🤖 NotebookLMで復習する](https://notebook.google.com/notebook/3db4b09b-d85b-4103-80fa-455c7a35cdf9)（この回の内容をAIに質問できます）
+    - [🤖 NotebookLMで復習する](https://notebook.google.com/notebook/3db4b09b-d85b-4103-80fa-455c7a35cdf9)（この回の内容をAIに質問できます。6分7秒の解説動画もあります）
 <!-- LINKS:END -->
 
 ## この回のゴール
