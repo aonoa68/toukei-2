@@ -13,6 +13,7 @@
     - [📓 Colabノートを開く（12_cascade.ipynb）](https://colab.research.google.com/github/aonoa68/toukei-2/blob/main/colab/12_cascade.ipynb)
     - [📝 課題を提出する（Moodle・第12回）](https://moodle.hokusei.ac.jp/mod/assign/view.php?id=990647)
     - 課題の本文は**このページの末尾**にあります
+    - [🤖 NotebookLMで復習する](https://notebook.google.com/notebook/3db4b09b-d85b-4103-80fa-455c7a35cdf9)（この回の内容をAIに質問できます）
 <!-- LINKS:END -->
 
 ## この回のゴール
@@ -215,7 +216,7 @@ Colab の $m$ は、行動から読み取れたシグナルの「1の数 − 0�
 
 ## 今日の課題（Moodle提出）
 
-**配点：100点（選択40点 ＋ 記述60点）／ 提出先：Moodle ／ 提出期限：次回授業の開始時刻まで**
+**配点：100点（選択40点 ＋ 記述60点）／ 提出先：Moodle ／ 提出期限：2027年1月12日（火）13:00**（＝第13回の開始時刻）
 
 第12回のColabノート `12_cascade.ipynb` を上から実行し、結果を見たうえで答えること。
 
